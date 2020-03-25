@@ -3,6 +3,10 @@
 
 ## Integrating work from 2019-2020 hackathons
 
+
+- [Tasks for Friday MID sessions](https://github.com/HCMID/germanicus/wiki/Tasks)
+
+
 ### Already integrated
 
 - Validation uses MID libraries current as of spring, 2020
