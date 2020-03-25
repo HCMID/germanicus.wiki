@@ -5,7 +5,7 @@
 
 
 - [Tasks for Friday MID sessions](https://github.com/HCMID/germanicus/wiki/Tasks)
-
+- [Editorial policies](https://github.com/HCMID/germanicus/wiki/Policies)
 
 ### Already integrated
 
