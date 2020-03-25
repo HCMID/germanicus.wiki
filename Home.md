@@ -16,3 +16,8 @@ XML editions of the *Aratea* and of the scholia are organized by team in subdire
 - `editions/aratea-bern88.xml` is the edition of the *Aratea*
 - `editions/scholia-bern88.xml` is the edition of the scholia
 
+
+## Challenges
+
+We take our canonical references for the lines of the *Aratea* from the edition of Breysig. (You can find a CEX format version of Breysig in the file `aratea-breysig-1899.cex`.)  The sections of the Bern MS are often in a different order from Breysig, so we have to be sure when we add edited text from one of the hackathons that we put it in the correct place in the MS edition: we can't blindly follow Breysig's sequence.
+
