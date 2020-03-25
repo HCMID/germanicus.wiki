@@ -11,7 +11,8 @@
 
 ### Not yet integrated
 
-XML editions of the *Aratea* and of the scholia are organized by team in subdirectories of the `2019` and `2020` directories.
+XML editions of the *Aratea* and of the scholia are organized by team in subdirectories of the `2019` and `2020` directories.  We need to integrate these into two XML files:
 
+- `editions/aratea-bern88.xml` is the edition of the *Aratea*
+- `editions/scholia-bern88.xml` is the edition of the scholia
 
-To integrate material
