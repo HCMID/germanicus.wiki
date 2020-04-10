@@ -8,6 +8,10 @@ We need to explicitly define:
 
 ### TEI usage
 
+`sic` and `corr`
+
+![Folio 1 v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.3790,0.3741,0.03718,0.02091&wID=300&CVT=JPEG)
+
 
 `orig` and `reg` 
 
