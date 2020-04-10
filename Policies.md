@@ -8,5 +8,8 @@ We need to explicitly define:
 
 ### TEI usage
 
+
+`orig` and `reg` 
+
 ![Folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4023,0.3515,0.05153,0.02617&wID=500&CVT=JPEG)
 
