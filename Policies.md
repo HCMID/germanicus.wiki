@@ -6,14 +6,24 @@ We need to explicitly define:
 - how are we recording graphics and relating them to the text?
 
 
+### Charater set
+
+ae ligature:
+
+![ae](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.3723,0.3937,0.01190,0.01541&wID=60&CVT=JPEG)
+
 ### TEI usage
 
+Paired within `choice`:
+
 `sic` and `corr`
+
+We use `sic`/`corr` to mark places where the original text has been corrected.  In Bern 88, the scribe likes to mark text to remove with an underdot signifying "delete this";  the correction can be written directly over the "erroneous" text.  This habit 
 
 ![Folio 1 v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.3790,0.3741,0.03718,0.02091&wID=300&CVT=JPEG)
 
 
 `orig` and `reg` 
 
-![Folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4023,0.3515,0.05153,0.02617&wID=500&CVT=JPEG)
+![Folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4023,0.3515,0.05153,0.02617&wID=300&CVT=JPEG)
 
