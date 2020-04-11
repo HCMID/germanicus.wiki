@@ -8,11 +8,21 @@ We need to explicitly define:
 
 ### Character set
 
-high stop: transcribed as `~` (Unicode high stop is evil)
+**high stop**: transcribed as `~` (Unicode high stop is evil)
 
-ae ligature: transcribed simply as a `ae` (variant letter form)
+![high stop](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.5737,0.1311,0.06230,0.01602&wID=300&CVT=JPEG) 
+
+```
+auctor ~
+```
+
+**ae ligature**: transcribed simply as a `ae` (variant letter form)
 
 ![ae](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.3723,0.3937,0.01190,0.01541&wID=60&CVT=JPEG)
+
+```
+ae
+```
 
 ### TEI usage
 
