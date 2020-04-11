@@ -57,6 +57,13 @@ We use `sic`/`corr` to mark places where the original text has been corrected.  
 <choice><sic>adsis</sic><corr>assis</corr></choice>
 ```
 
+
+![long deletion](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.2648,0.6327,0.07436,0.01773&wID=5000&CVT=JPEG)
+
+```
+<choice><sic>donabat</sic><corr>donauit</corr>
+```
+
 `orig` and `reg` 
 
 ![Folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4023,0.3515,0.05153,0.02617&wID=300&CVT=JPEG)
