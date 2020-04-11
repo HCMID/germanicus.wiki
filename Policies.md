@@ -17,7 +17,7 @@ auctor ~
 ```
 
 
-### Character set: variant forms of letters
+### Character set: variant forms of letters and ligatures
 
 **final m**
 
@@ -27,12 +27,20 @@ auctor ~
 cancrum
 ```
 
-**ae ligature**: transcribed simply as a `ae` (variant letter form)
+**ae ligature**
 
 ![ae](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.3723,0.3937,0.01190,0.01541&wID=60&CVT=JPEG)
 
 ```
 ae
+```
+
+**et ligature**
+
+![et](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4555,0.4447,0.01582,0.01064&wID=60&CVT=JPEG)
+
+```
+et
 ```
 
 ### TEI usage
