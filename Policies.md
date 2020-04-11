@@ -21,7 +21,7 @@ auctor ~
 
 **final m**
 
-![m](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4007,0.2002,0.04729,0.01639&wID=5000&CVT=JPEG)
+![m](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.4007,0.2002,0.04729,0.01639&wID=300&CVT=JPEG)
 
 ```
 cancrum
