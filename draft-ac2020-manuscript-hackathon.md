@@ -9,7 +9,7 @@
    - The "Aratea" is a collection of poems describing various constellations and contains artwork going along with the poems as well
 - **Structure and Set-up of Hackathon**
    - Students are split up into different teams (by school) and are each assigned a section of the manuscript
-   - Along with each time, there are two HCMID Holy Cross students or alumni to assist with any challenges or issues
+   - Along with each team, there are two HCMID Holy Cross students or alumni to assist with any challenges or issues
    - It is mostly the work of the younger students to work on the manuscript; however, the supervisors are there and willing to guide them through the language of the manuscript and to help download all the necessary software for the process
 - **Process of Hackathon**
    - A brief introduction explaining how to read the manuscript and to record various terminology (names of people, corrections, abbreviations, etc.)
