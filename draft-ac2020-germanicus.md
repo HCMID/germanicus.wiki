@@ -3,9 +3,13 @@
 
 ### Work until March 13
 
-- the MS: why this *diplomatic* edition is interesting
+###Why this *diplomatic* edition is interesting
+-The manuscript differs, in both content and ordering of lines, from other editions of the Aratea.
+-The illustrations, and their relationship to the text, show a level of comprehension and engagement with the text on the part of the illustrator.
+-The second pass offers a window into the editorial process, and the textual variation of the manuscript edition.
+
 - developing [editorial policies](https://github.com/HCMID/germanicus/wiki/Policies)
-- validating work
+
 
 
 ### Work after March 13
@@ -36,5 +40,8 @@ Caption: The scholia for each constellation formulaically starts with the name o
 ![folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.2588,0.6507,0.4349,0.03449&wID=800&CVT=JPEG)
 Caption: A second scribal pass offers textual variations that reflect different manuscript traditions and scribal corrections to the main text. In this example, the second hand adds an additional line to the passage, and as seen in the first word of the line, offers an orthographic variation. 
 
+###Validating Work
+-Validation allows us to maintain consistent editorial standards and ensures that the text is encoded in a manner that is conducive to digital analysis.
+-Verification allows us to weed out errors in transcription and association, and checks our documentation of the text.
 
 
