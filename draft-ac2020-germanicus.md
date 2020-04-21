@@ -20,7 +20,7 @@ Caption: The "table of contents" of this manuscript also serves as a scientific 
 
 ### Image, Text, and Scholia As A Unit
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_002r.tif&RGN=0.04273,0.5668,0.8731,0.2853&wID=5000&CVT=JPEG)
-Caption:
+Caption: The text of the manuscript differs substantially in terms of ordering from other versions of the poem. Sections on each constellation have been moved around as though they function as individual units. The manuscript's outline reflects this grouping by positioning the text, scholion, and illustration for each constellation as a unit separate from the others.
 
 ### The Relationship Between Image and Scholia
 
