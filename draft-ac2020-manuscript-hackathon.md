@@ -5,6 +5,7 @@ Written by Stacey Kaliabakos '23 and Ryan Wynn '23
 - **What is Hackathon?**
    - Hackathon is an annual event where several high schools and middle school send groups of students to the College to work on transcribing Latin manuscripts into digital references.
        - The first Hackathon took place in 2018 and was organized by Hannah Nguyen '19. This year's Hackathon was organized by Thomas Posillico '20.
+       - Additionally, Hackathon plays a unique role in bringing HCMID alumni and current students together.
    - In 2020 and 2019, we worked on Germanicus' "Aratea" and hope to publish our work on it soon.
    - The "Aratea" is a collection of poems describing various constellations and contains artwork that corresponds with the poems as well.
 - **Structure and Set-up of Hackathon**
