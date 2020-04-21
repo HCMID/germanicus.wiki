@@ -34,6 +34,7 @@ Caption: The scholia for each constellation formulaically starts with the name o
 
 ### Illustration of A Second Pass
 ![folio 1 verso](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/bern88imgs/v1/bern88_001v.tif&RGN=0.2588,0.6507,0.4349,0.03449&wID=800&CVT=JPEG)
+Caption: A second scribal pass offers textual variations that reflect different manuscript traditions and scribal corrections to the main text. In this example, the second hand adds an additional line to the passage, and as seen in the first word of the line, offers an orthographic variation. 
 
 
 
